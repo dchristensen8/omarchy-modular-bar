@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "dchristensen8.modular-bar",
+  "name": "Modular Bar",
+  "version": "1.0.0",
+  "author": "dchristensen8",
+  "license": "MIT",
+  "description": "5-section Omarchy bar with anchored centers (Left, 25%, 50%, 75%, Right), free widget placement anywhere along the bar, dynamic custom snap clusters, and midpoint alignment guides.",
+  "kinds": [
+    "bar"
+  ],
+  "entryPoints": {
+    "bar": "Bar.qml"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.bar"
+  }
+}
